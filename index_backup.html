@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahrat Al-Bustan | Pure Natural Honey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.svg" alt="زهرة البستان" class="navbar-logo-img">
+            <span>زهرة البستان</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">الصفحة الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#about">لمحة عن المنتجات</a></li>
+            <li><a href="#contact">التواصل</a></li>
+        </ul>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="logo.svg" alt="شعار زهرة البستان" class="hero-emblem" id="hero-logo">
+            <h1>زهرة البستان</h1>
+            <p class="tagline"><span class="animated-text">عسل نحل طبيعي 100%</span></p>
+            <a href="#products" class="btn-primary">🛒 الشراء الان</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2 class="section-title animated-title">المنتجات</h2>
+        <div class="product-grid" id="product-grid">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>قصتنا</h2>
+                <p>في زهرة البستان، نؤمن بالقوة العلاجية للطبيعة. يتم حصاد العسل الخاص بنا مباشرة من مزارع النحل النقية لدينا، مما يضمن حصولك على عسل طبيعي نقي وعالي الجودة. كل عبوة هي دليل على التزامنا بالصحة، الاستدامة، والمذاق الذي لا مثيل له.</p>
+            </div>
+            <div class="about-image">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>تواصل معنا</h2>
+        <p>هل لديك استفسارات؟ تواصل معنا مباشرة!</p>
+        <div class="contact-info">
+            <a href="https://wa.me/201140005354" target="_blank" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب
+            </a>
+            <p><i class="fa-solid fa-envelope"></i> info@zahratalbustan.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> القاهرة، مصر</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 زهرة البستان. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>عربة التسوق</h2>
+            <button class="close-cart" id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">0 EGP</span>
+            </div>
+            <div class="checkout-form">
+                <h3>تفاصيل التوصيل</h3>
+                <input type="text" id="cust-name" placeholder="الاسم بالكامل" required>
+                <input type="text" id="cust-address" placeholder="عنوان التوصيل" required>
+                <input type="tel" id="cust-phone" placeholder="رقم الهاتف" required>
+                <textarea id="cust-notes" placeholder="ملاحظات إضافية (اختياري)" rows="2"></textarea>
+                <button class="btn-checkout" id="btn-checkout"><i class="fa-solid fa-check"></i> تأكيد الطلب</button>
+            </div>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="success-modal">
+        <div class="modal-content">
+            <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+            <h2>تم تأكيد طلبك بنجاح!</h2>
+            <p>شكراً لتسوقك من زهرة البستان. سنتواصل معك قريباً لتأكيد موعد التوصيل.</p>
+            <button class="btn-primary" onclick="closeSuccessModal()">حسناً</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
